@@ -14,7 +14,7 @@ We all know the classic strategy for dynamically allocating arrays. You allocate
 ## Performance
 The size of the blocks as a power of 2 allows us to address the array very quickly. The blocks can be contained without problems in a memory page, using processor caching optimization.
 
-Here are some statistics on time and space. With _std array_ I mean a static array allocated on the stack, used as a comparison. See the files under the _Other_ folder for other implementations of the standard algorithm compared to FastDynamicArray.
+Here are some statistics on time and space. With _std array_ I mean a static array allocated on the stack, used as a comparison. See the files under the _Other_ folder for other implementations of the standard algorithm compared to FastDynamicArray. All tests are to be considered the worst case.
 
 ### INSERT (in _s_)
 |Algorithm|100.000|1.000.000|25.000.000|50.000.000|

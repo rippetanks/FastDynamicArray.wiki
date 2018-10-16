@@ -78,3 +78,8 @@ Here are some statistics on time and space. With _std array_ I mean a static arr
 |float|32 bit|0,001|0,014|0,358|0,718|
 |double|64 bit|0,002|0,021|0,565|1,145|
 |long double|96 bit|0,002|0,022|0,665|1,325|
+
+> Tests performed on:
+> * Windows 10 Pro 64bit (page 4 KB)
+> * Intel Core i7-3770 3.40GHz (4 core) (8MB cache L3, 1MB cache L2, 256KB cache L1)
+> * 8GB RAM DDR3 1600MHz
